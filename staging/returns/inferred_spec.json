@@ -1,0 +1,24 @@
+{
+  "strict": false,
+  "max_reject_rate": 0.5,
+  "columns": {
+    "return_id": {
+      "type": "str"
+    },
+    "order_line_id": {
+      "type": "str"
+    },
+    "returned_on": {
+      "type": "date"
+    },
+    "qty_returned": {
+      "type": "int"
+    },
+    "refund_amount": {
+      "type": "float"
+    },
+    "reason": {
+      "type": "str"
+    }
+  }
+}

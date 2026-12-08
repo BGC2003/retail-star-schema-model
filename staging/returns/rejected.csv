@@ -1,0 +1,3 @@
+return_id,order_line_id,returned_on,qty_returned,refund_amount,reason,rejection_reason
+RET-99999,ORD-100121-4,2025-01-24,0,18.5,Wrong size or colour,qty_returned_below_min
+RET-99998,ORD-100123-1,2025-01-21,1,46.75,,reason_missing

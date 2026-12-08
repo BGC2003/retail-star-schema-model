@@ -1,0 +1,33 @@
+{
+  "strict": false,
+  "max_reject_rate": 0.5,
+  "columns": {
+    "sku": {
+      "type": "int"
+    },
+    "product_name": {
+      "type": "str"
+    },
+    "category": {
+      "type": "str"
+    },
+    "subcategory": {
+      "type": "str"
+    },
+    "brand": {
+      "type": "str"
+    },
+    "supplier": {
+      "type": "str"
+    },
+    "unit_cost": {
+      "type": "float"
+    },
+    "list_price": {
+      "type": "float"
+    },
+    "launched": {
+      "type": "date"
+    }
+  }
+}

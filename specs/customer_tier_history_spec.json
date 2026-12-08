@@ -1,0 +1,9 @@
+{
+  "strict": true,
+  "max_reject_rate": 0.01,
+  "columns": {
+    "customer_id":    {"type": "str", "required": true, "pattern": "C\\d{5}"},
+    "loyalty_tier":   {"type": "str", "required": true, "allowed": ["Bronze", "Silver", "Gold"]},
+    "effective_from": {"type": "date", "required": true, "max": "today"}
+  }
+}

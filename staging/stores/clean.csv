@@ -1,0 +1,9 @@
+store_code,store_name,city,region,country,format,opened_on,floor_area_sqft
+S01,London Oxford Street,London,London,England,High Street,2012-03-01,12000
+S02,Manchester Arndale,Manchester,North West,England,Shopping Centre,2014-09-15,9500
+S03,Leeds Trinity,Leeds,Yorkshire,England,Shopping Centre,2016-05-20,8000
+S04,Bristol Cabot Circus,Bristol,South West,England,Shopping Centre,2015-11-02,8500
+S05,Glasgow Buchanan,Glasgow,Scotland,Scotland,High Street,2018-04-12,7000
+S06,Birmingham Bullring,Birmingham,West Midlands,England,Shopping Centre,2017-08-30,9000
+S07,Cardiff Retail Park,Cardiff,Wales,Wales,Retail Park,2019-06-01,15000
+WEB,Online Store,,Online,United Kingdom,Online,2013-01-01,

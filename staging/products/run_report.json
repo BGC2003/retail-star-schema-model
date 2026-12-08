@@ -1,0 +1,42 @@
+{
+  "source": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\raw\\products.csv",
+  "name": "products",
+  "started_at": "2026-12-08T12:17:39",
+  "duration_seconds": 0.02,
+  "spec_used": true,
+  "column_types": {
+    "sku": "str",
+    "product_name": "str",
+    "category": "str",
+    "subcategory": "str",
+    "brand": "str",
+    "supplier": "str",
+    "unit_cost": "float",
+    "list_price": "float",
+    "launched": "date"
+  },
+  "schema_drift": {
+    "missing_columns": [],
+    "unexpected_columns": [],
+    "type_drift": {}
+  },
+  "rows": {
+    "in": 52,
+    "empty_dropped": 0,
+    "duplicates_dropped": 1,
+    "valid": 50,
+    "rejected": 1
+  },
+  "values_not_matching_type": {},
+  "failures_by_rule": {
+    "sku_missing": 1
+  },
+  "outputs": {
+    "clean": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\products\\clean.csv",
+    "rejected": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\products\\rejected.csv",
+    "profile": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\products\\profile.csv",
+    "database": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\products\\products.db",
+    "inferred_spec": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\products\\inferred_spec.json",
+    "report": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\products\\run_report.json"
+  }
+}

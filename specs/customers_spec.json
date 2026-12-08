@@ -1,0 +1,14 @@
+{
+  "strict": true,
+  "max_reject_rate": 0.01,
+  "columns": {
+    "customer_id":  {"type": "str", "required": true, "unique": true, "pattern": "C\\d{5}"},
+    "signup_date":  {"type": "date", "required": true, "max": "today"},
+    "home_city":    {"type": "str"},
+    "region":       {"type": "str", "required": true,
+                     "allowed": ["London", "North West", "Yorkshire", "South West", "Scotland", "West Midlands", "Wales", "South East"]},
+    "age_band":     {"type": "str", "allowed": ["18-24", "25-34", "35-44", "45-54", "55-64", "65+"]},
+    "loyalty_tier": {"type": "str", "required": true, "allowed": ["Bronze", "Silver", "Gold"]},
+    "email_opt_in": {"type": "bool"}
+  }
+}

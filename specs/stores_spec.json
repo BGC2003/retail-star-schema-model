@@ -1,0 +1,14 @@
+{
+  "strict": true,
+  "max_reject_rate": 0.0,
+  "columns": {
+    "store_code":      {"type": "str", "required": true, "unique": true, "pattern": "S\\d{2}|WEB"},
+    "store_name":      {"type": "str", "required": true},
+    "city":            {"type": "str"},
+    "region":          {"type": "str", "required": true},
+    "country":         {"type": "str", "required": true},
+    "format":          {"type": "str", "required": true, "allowed": ["High Street", "Shopping Centre", "Retail Park", "Online"]},
+    "opened_on":       {"type": "date", "required": true, "max": "today"},
+    "floor_area_sqft": {"type": "int", "min": 1}
+  }
+}

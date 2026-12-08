@@ -1,0 +1,2 @@
+sku,product_name,category,subcategory,brand,supplier,unit_cost,list_price,launched,rejection_reason
+,Sample Item,Kitchen,Tableware,Coastline,Pembroke Ceramics,9.68,22.0,2022-01-01,sku_missing

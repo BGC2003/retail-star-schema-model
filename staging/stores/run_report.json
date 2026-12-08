@@ -1,0 +1,39 @@
+{
+  "source": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\raw\\stores.csv",
+  "name": "stores",
+  "started_at": "2026-12-08T12:17:37",
+  "duration_seconds": 0.02,
+  "spec_used": true,
+  "column_types": {
+    "store_code": "str",
+    "store_name": "str",
+    "city": "str",
+    "region": "str",
+    "country": "str",
+    "format": "str",
+    "opened_on": "date",
+    "floor_area_sqft": "int"
+  },
+  "schema_drift": {
+    "missing_columns": [],
+    "unexpected_columns": [],
+    "type_drift": {}
+  },
+  "rows": {
+    "in": 8,
+    "empty_dropped": 0,
+    "duplicates_dropped": 0,
+    "valid": 8,
+    "rejected": 0
+  },
+  "values_not_matching_type": {},
+  "failures_by_rule": {},
+  "outputs": {
+    "clean": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\stores\\clean.csv",
+    "rejected": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\stores\\rejected.csv",
+    "profile": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\stores\\profile.csv",
+    "database": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\stores\\stores.db",
+    "inferred_spec": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\stores\\inferred_spec.json",
+    "report": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\stores\\run_report.json"
+  }
+}

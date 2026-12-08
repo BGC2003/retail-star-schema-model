@@ -1,0 +1,3 @@
+customer_id,signup_date,home_city,region,age_band,loyalty_tier,email_opt_in,rejection_reason
+C00011,2026-05-27,Cardiff,Wales,35-44,Bronze,,email_opt_in_not_true_false; customer_id_duplicate
+,2023-10-25,Glasgow,Atlantis,18-24,Gold,False,customer_id_missing; region_not_allowed

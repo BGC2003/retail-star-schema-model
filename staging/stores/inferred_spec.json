@@ -1,0 +1,30 @@
+{
+  "strict": false,
+  "max_reject_rate": 0.5,
+  "columns": {
+    "store_code": {
+      "type": "str"
+    },
+    "store_name": {
+      "type": "str"
+    },
+    "city": {
+      "type": "str"
+    },
+    "region": {
+      "type": "str"
+    },
+    "country": {
+      "type": "str"
+    },
+    "format": {
+      "type": "str"
+    },
+    "opened_on": {
+      "type": "date"
+    },
+    "floor_area_sqft": {
+      "type": "int"
+    }
+  }
+}

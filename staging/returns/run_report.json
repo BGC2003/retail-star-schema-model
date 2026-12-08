@@ -1,0 +1,40 @@
+{
+  "source": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\raw\\returns.csv",
+  "name": "returns",
+  "started_at": "2026-12-08T12:17:46",
+  "duration_seconds": 0.05,
+  "spec_used": true,
+  "column_types": {
+    "return_id": "str",
+    "order_line_id": "str",
+    "returned_on": "date",
+    "qty_returned": "int",
+    "refund_amount": "float",
+    "reason": "str"
+  },
+  "schema_drift": {
+    "missing_columns": [],
+    "unexpected_columns": [],
+    "type_drift": {}
+  },
+  "rows": {
+    "in": 2259,
+    "empty_dropped": 0,
+    "duplicates_dropped": 0,
+    "valid": 2257,
+    "rejected": 2
+  },
+  "values_not_matching_type": {},
+  "failures_by_rule": {
+    "qty_returned_below_min": 1,
+    "reason_missing": 1
+  },
+  "outputs": {
+    "clean": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\returns\\clean.csv",
+    "rejected": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\returns\\rejected.csv",
+    "profile": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\returns\\profile.csv",
+    "database": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\returns\\returns.db",
+    "inferred_spec": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\returns\\inferred_spec.json",
+    "report": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\returns\\run_report.json"
+  }
+}

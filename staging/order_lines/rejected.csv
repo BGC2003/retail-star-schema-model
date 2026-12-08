@@ -1,0 +1,11 @@
+order_line_id,order_id,line_no,ordered_at,customer_id,store_code,channel,sku,qty,unit_price,unit_cost,discount_pct,payment_method,promo_code,rejection_reason
+ORD-900000-1,ORD-900000,3,2025-01-18 09:30:00,,S03,In-store,101161,0,12.0,4.08,0.0,Card,,qty_below_min
+ORD-900001-1,ORD-900001,1,2025-02-04 15:38:00,C04458,S01,In-store,101026,,34.99,19.59,0.0,Contactless,,qty_not_whole_number
+ORD-900002-1,ORD-900002,2,2025-02-23 08:35:00,,S03,In-store,101161,1,,4.08,0.1,Card,SEASONAL,unit_price_missing
+ORD-900003-1,ORD-900003,2,,C03517,S06,In-store,100119,2,24.99,11.25,0.0,Contactless,,ordered_at_not_date
+ORD-900004-1,ORD-900004,2,2027-01-15 10:00:00,C04606,S04,In-store,100205,2,14.99,6.0,0.2,Card,SEASONAL,ordered_at_in_future
+ORD-900005-1,ORD-900005,1,2025-04-10 09:24:00,C04949,S02,In-store,100323,3,27.0,11.61,0.0,Bitcoin,,payment_method_not_allowed
+ORD-900006-1,ORD-900006,2,2025-04-24 14:14:00,C02961,WEB,Online,100279,2,34.0,15.64,1.4,Card,SEASONAL,discount_pct_above_max
+ORD-900007-1,ORD-900007,1,2025-05-08 10:24:00,C01709,S02,Telephone,101161,1,12.0,4.08,0.0,Contactless,,channel_not_allowed
+ORD-900008-1,ORD-900008,1,2025-05-22 17:31:00,C02351,S03,Click & Collect,ABC123,1,45.0,23.4,0.0,Card,,sku_bad_pattern
+ORD-900009-1,ORD-900009,2,2025-06-04 15:11:00,C03531,S03,In-store,100398,-1,65.0,29.25,0.0,Card,,qty_below_min

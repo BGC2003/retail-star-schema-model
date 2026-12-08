@@ -1,0 +1,27 @@
+{
+  "strict": false,
+  "max_reject_rate": 0.5,
+  "columns": {
+    "customer_id": {
+      "type": "str"
+    },
+    "signup_date": {
+      "type": "date"
+    },
+    "home_city": {
+      "type": "str"
+    },
+    "region": {
+      "type": "str"
+    },
+    "age_band": {
+      "type": "str"
+    },
+    "loyalty_tier": {
+      "type": "str"
+    },
+    "email_opt_in": {
+      "type": "bool"
+    }
+  }
+}

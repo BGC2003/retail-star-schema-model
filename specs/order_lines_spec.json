@@ -1,0 +1,20 @@
+{
+  "strict": true,
+  "max_reject_rate": 0.01,
+  "columns": {
+    "order_line_id":  {"type": "str", "required": true, "unique": true, "pattern": "ORD-\\d{6}-\\d+"},
+    "order_id":       {"type": "str", "required": true, "pattern": "ORD-\\d{6}"},
+    "line_no":        {"type": "int", "required": true, "min": 1},
+    "ordered_at":     {"type": "date", "required": true, "min": "2025-01-01", "max": "today"},
+    "customer_id":    {"type": "str", "pattern": "C\\d{5}"},
+    "store_code":     {"type": "str", "required": true, "pattern": "S\\d{2}|WEB"},
+    "channel":        {"type": "str", "required": true, "allowed": ["In-store", "Online", "Click & Collect"]},
+    "sku":            {"type": "str", "required": true, "pattern": "\\d{6}"},
+    "qty":            {"type": "int", "required": true, "min": 1, "max": 50},
+    "unit_price":     {"type": "float", "required": true, "min": 0.01},
+    "unit_cost":      {"type": "float", "required": true, "min": 0},
+    "discount_pct":   {"type": "float", "required": true, "min": 0, "max": 0.9},
+    "payment_method": {"type": "str", "required": true, "allowed": ["Card", "Contactless", "Cash", "PayPal", "Gift Card"]},
+    "promo_code":     {"type": "str"}
+  }
+}

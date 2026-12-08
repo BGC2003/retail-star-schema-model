@@ -1,0 +1,58 @@
+{
+  "source": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\raw\\order_lines.csv",
+  "name": "order_lines",
+  "started_at": "2026-12-08T12:17:43",
+  "duration_seconds": 1.62,
+  "spec_used": true,
+  "column_types": {
+    "order_line_id": "str",
+    "order_id": "str",
+    "line_no": "int",
+    "ordered_at": "date",
+    "customer_id": "str",
+    "store_code": "str",
+    "channel": "str",
+    "sku": "str",
+    "qty": "int",
+    "unit_price": "float",
+    "unit_cost": "float",
+    "discount_pct": "float",
+    "payment_method": "str",
+    "promo_code": "str"
+  },
+  "schema_drift": {
+    "missing_columns": [],
+    "unexpected_columns": [],
+    "type_drift": {}
+  },
+  "rows": {
+    "in": 50799,
+    "empty_dropped": 0,
+    "duplicates_dropped": 3,
+    "valid": 50786,
+    "rejected": 10
+  },
+  "values_not_matching_type": {
+    "ordered_at": 1,
+    "qty": 1
+  },
+  "failures_by_rule": {
+    "ordered_at_not_date": 1,
+    "qty_not_whole_number": 1,
+    "ordered_at_in_future": 1,
+    "channel_not_allowed": 1,
+    "sku_bad_pattern": 1,
+    "qty_below_min": 2,
+    "unit_price_missing": 1,
+    "discount_pct_above_max": 1,
+    "payment_method_not_allowed": 1
+  },
+  "outputs": {
+    "clean": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\order_lines\\clean.csv",
+    "rejected": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\order_lines\\rejected.csv",
+    "profile": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\order_lines\\profile.csv",
+    "database": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\order_lines\\order_lines.db",
+    "inferred_spec": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\order_lines\\inferred_spec.json",
+    "report": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\order_lines\\run_report.json"
+  }
+}

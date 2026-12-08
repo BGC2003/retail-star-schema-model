@@ -1,0 +1,15 @@
+{
+  "strict": true,
+  "max_reject_rate": 0.1,
+  "columns": {
+    "sku":          {"type": "str", "required": true, "unique": true, "pattern": "\\d{6}"},
+    "product_name": {"type": "str", "required": true},
+    "category":     {"type": "str", "required": true, "allowed": ["Kitchen", "Home Decor", "Garden", "Electronics", "Bed & Bath"]},
+    "subcategory":  {"type": "str", "required": true},
+    "brand":        {"type": "str", "required": true},
+    "supplier":     {"type": "str", "required": true},
+    "unit_cost":    {"type": "float", "required": true, "min": 0},
+    "list_price":   {"type": "float", "required": true, "min": 0.01},
+    "launched":     {"type": "date", "max": "today"}
+  }
+}

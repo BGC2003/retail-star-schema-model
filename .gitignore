@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+warehouse.duckdb
+warehouse.duckdb.wal
+exports/
+# SQLite copies written by data_pipeline; clean.csv / rejected.csv are kept
+staging/*/*.db
+raw/

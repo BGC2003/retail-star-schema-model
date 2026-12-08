@@ -1,0 +1,15 @@
+{
+  "strict": false,
+  "max_reject_rate": 0.5,
+  "columns": {
+    "customer_id": {
+      "type": "str"
+    },
+    "loyalty_tier": {
+      "type": "str"
+    },
+    "effective_from": {
+      "type": "date"
+    }
+  }
+}

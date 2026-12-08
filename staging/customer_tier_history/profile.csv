@@ -1,0 +1,4 @@
+column,type,rows,empty,empty_pct,unique,min,max,mean,most_common,most_common_count
+customer_id,str,8402,0,0.0,6000,,,,C00001,3
+loyalty_tier,str,8402,0,0.0,3,,,,Bronze,6000
+effective_from,date,8402,0,0.0,1753,2022-01-01,2026-11-30,,,

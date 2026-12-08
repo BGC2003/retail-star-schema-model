@@ -1,0 +1,36 @@
+name: Build and test
+
+# Rebuilds the whole model from nothing on every push: generate the raw extracts,
+# clean them with data_pipeline (installed from GitHub), build the star schema in DuckDB,
+# run the 20 SQL data tests and the pytest suite, then run the KPI queries.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Install
+        run: pip install -r requirements.txt
+      - name: Generate, clean, build and run the data tests
+        run: python build.py --generate
+      - name: Pytest
+        run: python -m pytest -q
+      - name: KPI queries
+        run: python scripts/run_kpis.py
+      - name: Upload the KPI results
+        uses: actions/upload-artifact@v4
+        with:
+          name: kpi-results
+          path: docs/kpi_results.md

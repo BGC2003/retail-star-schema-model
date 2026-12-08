@@ -1,0 +1,48 @@
+{
+  "strict": false,
+  "max_reject_rate": 0.5,
+  "columns": {
+    "order_line_id": {
+      "type": "str"
+    },
+    "order_id": {
+      "type": "str"
+    },
+    "line_no": {
+      "type": "int"
+    },
+    "ordered_at": {
+      "type": "date"
+    },
+    "customer_id": {
+      "type": "str"
+    },
+    "store_code": {
+      "type": "str"
+    },
+    "channel": {
+      "type": "str"
+    },
+    "sku": {
+      "type": "int"
+    },
+    "qty": {
+      "type": "int"
+    },
+    "unit_price": {
+      "type": "float"
+    },
+    "unit_cost": {
+      "type": "float"
+    },
+    "discount_pct": {
+      "type": "float"
+    },
+    "payment_method": {
+      "type": "str"
+    },
+    "promo_code": {
+      "type": "str"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "strict": true,
+  "max_reject_rate": 0.01,
+  "columns": {
+    "return_id":     {"type": "str", "required": true, "unique": true, "pattern": "RET-\\d{5}"},
+    "order_line_id": {"type": "str", "required": true},
+    "returned_on":   {"type": "date", "required": true, "max": "today"},
+    "qty_returned":  {"type": "int", "required": true, "min": 1},
+    "refund_amount": {"type": "float", "required": true, "min": 0},
+    "reason":        {"type": "str", "required": true,
+                      "allowed": ["Changed mind", "Wrong size or colour", "Not as described", "Damaged or defective", "Arrived late"]}
+  }
+}

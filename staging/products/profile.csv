@@ -1,0 +1,10 @@
+column,type,rows,empty,empty_pct,unique,min,max,mean,most_common,most_common_count
+sku,str,50,0,0.0,50,,,,100109,1
+product_name,str,50,0,0.0,50,,,,Cast Iron Casserole 24cm,1
+category,str,50,0,0.0,9,,,,Kitchen,10
+subcategory,str,50,0,0.0,18,,,,Lighting,5
+brand,str,50,0,0.0,6,,,,Harbour,20
+supplier,str,50,0,0.0,8,,,,Arden Interiors,10
+unit_cost,float,50,0,0.0,50,4.32,164.34,28.76,,
+list_price,float,50,0,0.0,35,12,249,55.18,,
+launched,date,50,0,0.0,14,2022-01-01,2023-06-28,,,

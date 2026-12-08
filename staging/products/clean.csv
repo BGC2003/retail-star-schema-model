@@ -1,0 +1,51 @@
+sku,product_name,category,subcategory,brand,supplier,unit_cost,list_price,launched
+100109,Cast Iron Casserole 24cm,Kitchen,Cookware,Harbour,Northfield Housewares,28.32,59.0,2022-01-01
+100119,Non-Stick Frying Pan 28cm,Kitchen,Cookware,Harbour,Northfield Housewares,11.25,24.99,2022-01-01
+100158,Stainless Saucepan Set,Kitchen,Cookware,Harbour,Northfield Housewares,39.5,79.0,2022-01-01
+100181,Stoneware Dinner Set 12pc,Kitchen,Tableware,Coastline,Pembroke Ceramics,20.58,49.0,2022-01-01
+100205,Glass Tumblers Set of 6,Kitchen,Tableware,Coastline,Pembroke Ceramics,6.0,14.99,2023-06-21
+100221,Oak Serving Board,Kitchen,Tableware,Coastline,Pembroke Ceramics,9.68,22.0,2022-01-01
+100251,Silicone Utensil Set,Kitchen,Utensils,Harbour,Northfield Housewares,4.94,12.99,2022-01-01
+100279,Chef's Knife 20cm,Kitchen,Utensils,Harbour,Northfield Housewares,15.64,34.0,2022-01-01
+100289,Glass Storage Jars Set of 3,Kitchen,Storage,Harbour,Northfield Housewares,7.4,18.5,2023-06-13
+100323,Bamboo Bread Bin,Kitchen,Storage,Harbour,Northfield Housewares,11.61,27.0,2022-01-01
+100356,Ceramic Table Lamp,Home Decor,Lighting,Lumen & Co,Brightside Lighting,19.8,45.0,2023-06-06
+100365,Rattan Pendant Shade,home decor,Lighting,Lumen & Co,Brightside Lighting,16.38,39.0,2022-01-01
+100380,LED Floor Lamp,Home Decor,Lighting,Lumen & Co,Brightside Lighting,44.5,89.0,2022-01-01
+100398,Round Brass Mirror 60cm,Home Decor,Mirrors,Coastline,Arden Interiors,31.01,65.0,2022-01-01
+100430,Full Length Mirror,Home Decor,Mirrors,Coastline,Arden Interiors,48.34,95.0,2023-06-04
+100458,Linen Cushion Cover,Home Decor,Accessories,Coastline,Arden Interiors,5.94,16.0,2023-06-02
+100475,Scented Candle Large,Home Decor,Accessories,Coastline,Arden Interiors,6.61,19.5,2023-06-14
+100512,Ceramic Vase,Home Decor,Accessories,Coastline,Arden Interiors,9.67,24.0,2022-01-01
+100550,Wool Throw,Home Decor,Accessories,Coastline,Arden Interiors,26.82,55.0,2023-06-02
+100569,Framed Coastal Print,Home Decor,Wall Art,Coastline,Arden Interiors,13.36,35.0,2023-06-28
+100603,Folding Garden Chair,Garden,Furniture,GreenLeaf,GreenLeaf Outdoor,23.4,45.0,2022-01-01
+100634,Rattan Bistro Set,Garden,Furniture,GreenLeaf,GreenLeaf Outdoor,103.95,189.0,2022-01-01
+100645,Acacia Garden Bench,Garden,Furniture,Harbour,Oakridge Garden Supply,74.5,149.0,2022-01-01
+100684,Terracotta Planter Large,Garden,Planters,Harbour,Oakridge Garden Supply,11.6,29.0,2022-01-01
+100712,Hanging Basket,Garden,Planters,Harbour,Oakridge Garden Supply,5.7,15.0,2022-01-01
+100735,Solar Festoon Lights,garden,Lighting,GreenLeaf,GreenLeaf Outdoor,14.4,32.0,2022-01-01
+100766,Solar Path Lights 6pk,Garden,Lighting,GreenLeaf,GreenLeaf Outdoor,10.56,24.0,2023-06-10
+100775,Pruning Shears,garden,Tools,Harbour,Oakridge Garden Supply,7.56,18.0,2022-01-01
+100804,Garden Hose 30m,Garden,Tools,Harbour,Oakridge Garden Supply,16.45,35.0,2023-06-05
+100814,Charcoal Kettle BBQ,Garden,BBQ,Harbour,Oakridge Garden Supply,54.45,99.0,2023-06-14
+100825,Bluetooth Speaker,Electronics,Audio,Sonance,Volt Distribution,36.58,59.0,2023-06-24
+100832,Wireless Headphones,Electronics,Audio,Sonance,Volt Distribution,56.96,89.0,2022-01-01
+100851,Smart Radio,Electronics,Audio,Sonance,Volt Distribution,42.78,69.0,2023-06-02
+100860,Electric Kettle,Electronics,Small Appliances,Brew & Co,Volt Distribution,22.62,39.0,2022-01-01
+100882,4-Slice Toaster,Electronics,Small Appliances,Brew & Co,Volt Distribution,26.1,45.0,2022-01-01
+100901,Bean-to-Cup Coffee Machine,electronics,Small Appliances,Brew & Co,Volt Distribution,164.34,249.0,2022-01-01
+100939,Air Fryer 5L,Electronics,Small Appliances,Brew & Co,Volt Distribution,62.37,99.0,2022-01-01
+100976,Smart Plug 2pk,Electronics,Smart Home,Sonance,Volt Distribution,13.74,24.99,2023-06-20
+100995,Video Doorbell,Electronics,Smart Home,Sonance,Volt Distribution,77.35,119.0,2022-01-01
+101026,Smart LED Bulbs 4pk,Electronics,Smart Home,Sonance,Volt Distribution,19.59,34.99,2022-01-01
+101054,Cotton Duvet Cover Double,Bed & Bath,Bedding,Harbour,Weavers Textiles,18.0,45.0,2022-01-01
+101065,Feather Pillow Pair,bed & bath,Bedding,Harbour,Weavers Textiles,11.02,29.0,2023-06-16
+101073,Linen Sheet Set King,Bed & Bath,Bedding,Harbour,Weavers Textiles,38.25,85.0,2022-01-01
+101089,Mattress Topper Double,Bed & Bath,Bedding,Harbour,Weavers Textiles,32.43,69.0,2022-01-01
+101109,Egyptian Cotton Towel Bale,Bed & Bath,Towels,Harbour,Weavers Textiles,19.6,49.0,2022-01-01
+101117,Bath Mat,Bed & Bath,Towels,Harbour,Weavers Textiles,4.9,14.0,2022-01-01
+101126,Bamboo Bath Caddy,Bed & Bath,Bathroom,Coastline,Arden Interiors,9.33,22.0,2023-06-09
+101161,Ceramic Soap Dispenser,Bed & Bath,Bathroom,Coastline,Arden Interiors,4.32,12.0,2022-01-01
+101181,Shower Curtain,Bed & Bath,Bathroom,Coastline,Arden Interiors,6.87,18.0,2023-06-02
+101219,Heated Towel Rail,Bed & Bath,Bathroom,Harbour,Weavers Textiles,70.95,129.0,2023-06-20

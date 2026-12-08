@@ -1,0 +1,7 @@
+column,type,rows,empty,empty_pct,unique,min,max,mean,most_common,most_common_count
+return_id,str,2257,0,0.0,2257,,,,RET-50001,1
+order_line_id,str,2257,0,0.0,2257,,,,ORD-100006-2,1
+returned_on,date,2257,0,0.0,659,2025-01-03,2026-11-30,,,
+qty_returned,int,2257,0,0.0,3,1,3,1.16,1,1960
+refund_amount,float,2257,0,0.0,394,9.89,584.01,64.86,,
+reason,str,2257,0,0.0,5,,,,Changed mind,833

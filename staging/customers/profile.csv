@@ -1,0 +1,8 @@
+column,type,rows,empty,empty_pct,unique,min,max,mean,most_common,most_common_count
+customer_id,str,6000,0,0.0,6000,,,,C00001,1
+signup_date,date,6000,0,0.0,1727,2022-01-01,2026-11-30,,,
+home_city,str,6000,0,0.0,8,,,,London,1391
+region,str,6000,0,0.0,8,,,,London,1391
+age_band,str,6000,0,0.0,6,,,,25-34,1455
+loyalty_tier,str,6000,0,0.0,3,,,,Bronze,4152
+email_opt_in,bool,6000,0,0.0,2,,,,True,3560

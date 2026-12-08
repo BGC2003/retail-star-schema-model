@@ -1,0 +1,45 @@
+{
+  "source": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\raw\\customers.csv",
+  "name": "customers",
+  "started_at": "2026-12-08T12:17:40",
+  "duration_seconds": 0.16,
+  "spec_used": true,
+  "column_types": {
+    "customer_id": "str",
+    "signup_date": "date",
+    "home_city": "str",
+    "region": "str",
+    "age_band": "str",
+    "loyalty_tier": "str",
+    "email_opt_in": "bool"
+  },
+  "schema_drift": {
+    "missing_columns": [],
+    "unexpected_columns": [],
+    "type_drift": {}
+  },
+  "rows": {
+    "in": 6002,
+    "empty_dropped": 0,
+    "duplicates_dropped": 0,
+    "valid": 6000,
+    "rejected": 2
+  },
+  "values_not_matching_type": {
+    "email_opt_in": 1
+  },
+  "failures_by_rule": {
+    "email_opt_in_not_true_false": 1,
+    "customer_id_missing": 1,
+    "customer_id_duplicate": 1,
+    "region_not_allowed": 1
+  },
+  "outputs": {
+    "clean": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\customers\\clean.csv",
+    "rejected": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\customers\\rejected.csv",
+    "profile": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\customers\\profile.csv",
+    "database": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\customers\\customers.db",
+    "inferred_spec": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\customers\\inferred_spec.json",
+    "report": "C:\\Users\\Benja\\Desktop\\CodingProjects\\star_schema_model\\staging\\customers\\run_report.json"
+  }
+}
